@@ -16,6 +16,7 @@ namespace VyaparClone.Controllers
         public ActionResult About()
         {
             ViewBag.Message = "Your application description page.";
+            ViewBag.Message = "this is rahul first feature 1  commit";
 
             return View();
         }
