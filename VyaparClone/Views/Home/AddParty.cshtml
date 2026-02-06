@@ -1,0 +1,281 @@
+﻿
+@{
+    ViewBag.Title = "AddParty";
+    Layout = "~/Views/Shared/_VLayout.cshtml";
+}
+
+<!-- Main Content -->
+<main class="main-content">
+    <div class="search-bar">
+        <div class="search-input">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Search Transactions">
+        </div>
+        <div class="action-buttons">
+            <button class="btn-add-sale"><i class="fas fa-plus"></i> Add Sale</button>
+            <button class="btn-add-purchase"><i class="fas fa-plus"></i> Add Purchase</button>
+            <button class="btn-more"><i class="fas fa-plus"></i></button>
+            <button class="btn-print"><i class="fas fa-print"></i></button>
+            <button class="btn-notifications"><i class="fas fa-bell"></i></button>
+        </div>
+    </div>
+
+    <div class="content-tabs">
+        <div class="tab active">NAME</div>
+        <!-- More tabs would go here -->
+    </div>
+
+    <div class="content-area">
+        <div class="parties-section">
+            <div class="import-parties">
+                <div class="import-icon">
+                    <i class="fas fa-address-book"></i>
+                </div>
+                <div class="import-text">
+                    <h3>Import Parties</h3>
+                    <p>Use contacts from your Phone or Gmail to create parties</p>
+                </div>
+                <div class="import-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </div>
+
+            <div class="parties-actions">
+                <div class="search-parties">
+                    <i class="fas fa-search"></i>
+                </div>
+                <button class="btn-add-party">
+                    <i class="fas fa-plus"></i> Add Party
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="more-options">
+                    <i class="fas fa-ellipsis-v"></i>
+                </div>
+            </div>
+
+            <div class="parties-table-header">
+                <div class="col-party">
+                    <i class="fas fa-arrow-up"></i> PARTY
+                    <i class="fas fa-filter"></i>
+                </div>
+                <div class="col-amount">AMOUNT</div>
+            </div>
+
+            <div class="parties-list">
+                <div class="party-item selected">
+                    <div class="party-name">A.G.PRINTERS</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Afroj</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Arihant Flexpack</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Armar Enterprises</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">ART PACKAGING</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Asma beevi</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Ayesha karediya</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Aysha's Mehnd</div>
+                    <div class="party-amount">676.80</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Basant khatri</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Benoy</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Bhotra Ram Himtts</div>
+                    <div class="party-amount">19,575.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Boxify Shanti Packs</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Ganesh kesarwani</div>
+                    <div class="party-amount">2,205.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Garima yadav</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Ghoomar Handloom</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Ghoomar Henna</div>
+                    <div class="party-amount">7,540.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+                <div class="party-item">
+                    <div class="party-name">Jora Singh</div>
+                    <div class="party-amount">0.00</div>
+                    <div class="party-actions"><i class="fas fa-ellipsis-v"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="party-details">
+            <div class="party-header">
+                <h2>A.G.PRINTERS</h2>
+                <div class="party-contact-icons">
+                    <i class="fas fa-comment"></i>
+                    <i class="fab fa-whatsapp"></i>
+                    <i class="fas fa-phone"></i>
+                </div>
+            </div>
+
+            <div class="party-info">
+                <div class="info-row">
+                    <div class="info-label">Phone:</div>
+                    <div class="info-value">+919251422057</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Email:</div>
+                    <div class="info-value">m9414123229@gmail.com</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Address:</div>
+                    <div class="info-value">Mod Bhatta, Sojat Road Marg, loc Mod Sojat City, Dist - Pali</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Gstin:</div>
+                    <div class="info-value">08AJAPC7089E1ZB</div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">No Credit Limit Set:</div>
+                    <div class="info-value"><a href="#" class="set-limit">Set Credit Limit</a></div>
+                </div>
+                <div class="info-row">
+                    <div class="info-label">Party Status:</div>
+                    <div class="info-value">
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="transactions-section">
+                <div class="section-header">
+                    <h3>TRANSACTIONS</h3>
+                    <div class="search-transactions">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search transactions">
+                    </div>
+                </div>
+
+                <div class="context-menu">
+                    <div class="menu-item">View/Edit</div>
+                    <div class="menu-item">Delete</div>
+                </div>
+
+                <div class="transactions-table">
+                    <div class="table-header">
+                        <div class="col-type">TYPE <i class="fas fa-filter"></i></div>
+                        <div class="col-number">NUMBER <i class="fas fa-filter"></i></div>
+                        <div class="col-date">DATE <i class="fas fa-filter"></i></div>
+                        <div class="col-total">TOTAL <i class="fas fa-filter"></i></div>
+                        <div class="col-balance">BALANCE/ UN... <i class="fas fa-filter"></i></div>
+                        <div class="col-status">STATUS <i class="fas fa-filter"></i></div>
+                        <div class="col-actions"></div>
+                    </div>
+
+                    <div class="table-body">
+                        <div class="transaction-row">
+                            <div class="col-type"><span class="dot red"></span> Purchase</div>
+                            <div class="col-number"></div>
+                            <div class="col-date">26/04/2024</div>
+                            <div class="col-total">₹ 7,887.00</div>
+                            <div class="col-balance">₹ 5,000.00</div>
+                            <div class="col-status">Partial</div>
+                            <div class="col-actions"><i class="fas fa-ellipsis-v"></i></div>
+                        </div>
+                        <div class="transaction-row">
+                            <div class="col-type"><span class="dot yellow"></span> Payment-Out</div>
+                            <div class="col-number">32</div>
+                            <div class="col-date">28/02/2024</div>
+                            <div class="col-total">₹ 5,000.00</div>
+                            <div class="col-balance">₹ 5,000.00</div>
+                            <div class="col-status">Unused</div>
+                            <div class="col-actions"><i class="fas fa-ellipsis-v"></i></div>
+                        </div>
+                        <div class="transaction-row">
+                            <div class="col-type"><span class="dot yellow"></span> Payment-Out</div>
+                            <div class="col-number"></div>
+                            <div class="col-date">28/01/2022</div>
+                            <div class="col-total">₹ 4,990.00</div>
+                            <div class="col-balance">₹ 4,990.00</div>
+                            <div class="col-status">Unused</div>
+                            <div class="col-actions"><i class="fas fa-ellipsis-v"></i></div>
+                        </div>
+                        <div class="transaction-row">
+                            <div class="col-type"><span class="dot red"></span> Purchase</div>
+                            <div class="col-number">202</div>
+                            <div class="col-date">21/01/2022</div>
+                            <div class="col-total">₹ 4,990.00</div>
+                            <div class="col-balance">₹ 4,990.00</div>
+                            <div class="col-status">Unpaid</div>
+                            <div class="col-actions"><i class="fas fa-ellipsis-v"></i></div>
+                        </div>
+                        <div class="transaction-row">
+                            <div class="col-type"><span class="dot yellow"></span> Payment-Out</div>
+                            <div class="col-number"></div>
+                            <div class="col-date">12/01/2022</div>
+                            <div class="col-total">₹ 2,495.00</div>
+                            <div class="col-balance">₹ 2,495.00</div>
+                            <div class="col-status">Unused</div>
+                            <div class="col-actions"><i class="fas fa-ellipsis-v"></i></div>
+                        </div>
+                        <div class="transaction-row">
+                            <div class="col-type"><span class="dot red"></span> Purchase</div>
+                            <div class="col-number"></div>
+                            <div class="col-date">10/01/2022</div>
+                            <div class="col-total">₹ 2,495.00</div>
+                            <div class="col-balance">₹ 2,495.00</div>
+                            <div class="col-status">Unpaid</div>
+                            <div class="col-actions"><i class="fas fa-ellipsis-v"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+

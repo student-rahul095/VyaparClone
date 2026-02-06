@@ -1,0 +1,104 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/Party1.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="top-header">
+            <div class="left-section">
+                <div class="logo-small">
+                    <img src="logo-small.png" alt="Logo">
+                </div>
+                <span>Company</span>
+                @*<span>Help</span>
+                <span>Shortcuts</span>
+                <i class="fas fa-sync-alt"></i>*@
+            </div>
+            @*<div class="center-section">
+                <div class="support-info">
+                    <span>Customer Support:</span>
+                    <a href="tel:+916344447752"><i class="fas fa-phone"></i> (+91)-6344447752</a>
+                    <span class="divider">|</span>
+                    <a href="#" class="support-link">Get Instant Online Support</a>
+                </div>
+            </div>
+            <div class="window-controls">
+                <button class="minimize"><i class="fas fa-minus"></i></button>
+                <button class="maximize"><i class="fas fa-square"></i></button>
+                <button class="close"><i class="fas fa-times"></i></button>
+            </div>*@
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <img src="#" alt="Logo" class="logo-small">
+                <div class="company-name">My Company</div>
+                <button class="toggle-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                    <li class="has-submenu active">
+                        <a href="#"><i class="fas fa-users"></i> Parties <i class="fas fa-chevron-down"></i></a>
+                        <ul class="submenu" style="display: block;">
+                            <li><a href="#"><i class="fas fa-circle-info"></i> Party Details <i class="fas fa-plus"></i></a></li>
+                            <li><a href="#"><i class="fas fa-star"></i> Loyalty Points</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-box"></i> Items <i class="fas fa-plus"></i></a>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="#"><i class="fas fa-tag"></i> Sale <i class="fas fa-chevron-down"></i></a>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="#"><i class="fas fa-shopping-cart"></i> Purchase & Expense <i class="fas fa-chevron-down"></i></a>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="#"><i class="fas fa-chart-line"></i> Grow Your Business <i class="fas fa-chevron-down"></i></a>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="#"><i class="fas fa-money-bill-wave"></i> Cash & Bank <i class="fas fa-chevron-down"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-chart-bar"></i> Reports</a>
+                    </li>
+                    @*<li>
+                        <a href="#"><i class="fas fa-sync"></i> Sync, Share & Backups <span class="badge">6</span></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-hand-holding-usd"></i> Apply For Loan</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-boxes"></i> Other Products</a>
+                    </li>
+                    <li class="has-submenu">
+                        <a href="#"><i class="fas fa-tools"></i> Utilities <i class="fas fa-chevron-down"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fas fa-info-circle"></i> Plan Info</a>
+                    </li>*@
+                </ul>
+            </nav>
+        </aside>
+        <div>
+            @RenderBody()
+        </div>
+    </div>
+
+    <script src="~/Scripts/Party1.js"></script>
+</body>
+</html>
